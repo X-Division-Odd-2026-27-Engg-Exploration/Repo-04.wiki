@@ -28,6 +28,15 @@ Signal the end of the cleaning cycle.
 
 4.3MORPHOLOGICAL CHART
 
+ Morphological Chart					
+Serial No.	Subfunctions	Means 1	Means 2	Means 3	Means 4
+1	Remove dirt from bottles				
+2	Supply cleaning liquid				
+3	Hold the bottle in position				
+4	Provide cleaning motion				
+5	Remove dirty water				
+6	Control machine operation				
+
 
 
 
