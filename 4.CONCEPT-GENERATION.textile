@@ -39,6 +39,20 @@ No.	Subfunctions
 6	Control machine operation	
 
 
+4.4 GENERATED CONCEPTS
+		CONCEPT DESIGN			
+Serial
+ No.    Subfunctions	               Concept 1	       CONCEPT2	             Concept 3	                           Concept 4
+1	Remove dirt from the
+        bottle           	Rotating cylindrical brush	Fixed cleaning brush	High-pressure water  jet	Ultrasonic cleaning
+
+
+2	Supply cleaning water	         DC water pump	       Gravity-fed water tanK      Manual water supply  	Solenoid valve-controlled supply
+3	Hold the bottle	Screw clamp	Spring-loaded holder	  Rubber-grip holder	Adjustable bottle holder
+4	Generate cleaning motion	DC motor-driven rotation	Stepper motor-driven rotation	Crank-slider reciprocating mechanism	Manual hand-crank mechanism
+5	Apply cleaning solution	Separate solution tank	Soap dispenser pump	Venturi-based mixing system	Manual detergent addition
+6	Remove dirty water	Flexible drainage pipe	Drainage outlet	Collection tray	Suction pump
+7	Control the machine	Manual switches	Timer-based control	Arduino-based control	Sensor-based automatic control
 
 				
 
