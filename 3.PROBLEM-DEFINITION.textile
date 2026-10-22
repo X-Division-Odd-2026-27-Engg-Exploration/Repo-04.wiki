@@ -51,6 +51,29 @@ Clearly communicate cycle completion.
 
 3.4 CONSTRAINS
 
+Must remain affordable.
+Must avoid damaging bottle surfaces.
+size should not exceed 1 litre
+Must not damage bottles.
+Brush must fit through the opening
+Cleaning mechanism must fit the bottle shape.
+Water flow and leakage must be controlled.
+Must use a suitable cleaning agent.
+Brush force and speed must be controlled.
+Actual time depends on bottle size and dirt level
+Controls must be easy to operate.
+Must fit different bottle sizes without cracking them.
+Must prevent leakage and splashing.
+Water supply is limited.
+Must meet electrical safety requirements
+Guards must not prevent normal operation.
+Limited footprint and working space.
+Must stay within the project budget.
+Components must be securely fitted during operation.
+Indicator must be visible or audible and use little power.
+
+
+3.5FUNCTIONS
 
 
 
