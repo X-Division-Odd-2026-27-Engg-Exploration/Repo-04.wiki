@@ -1,0 +1,27 @@
+4.1ESTABLISHING FUNCTIONS
+
+Clean dirty bottles.
+Hold and clean different bottles.
+Adjust to different bottle dimensions.
+Remove dirt and residue.
+Scrub the inner walls and bottom.
+Apply brushing or water jets externally.
+Deliver water to the cleaning area.
+Dispense cleaning solution.
+Rotate brushes against bottle surfaces.
+Control the cleaning duration.
+Start and stop the cleaning cycle using controls.
+Secure the bottle in position.
+Drain and collect wastewater.
+Deliver controlled quantities of water.
+Convert electrical energy into mechanical motion.
+Protect the user from moving components.
+Integrate components within a small frame.
+Use economical components
+Allow access to removable components
+Signal the end of the cleaning cycle.
+
+4.2FUNCTION TREE
+
+
+
