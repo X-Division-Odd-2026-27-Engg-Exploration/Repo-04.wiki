@@ -1,0 +1,4 @@
+NEED STATEMENT:
+ Design a automatic bottle cleaning machine which is able to do accurate & hygienic cleaning process. The machine should be easily portable & user-friendly. The machine must not exceed the volume of 6 cubic feet, and should be able to clean at least 2 to 3 bottles in one minute and the budget to build should not exceed 4500/-. The machine should work based on current or power supply, alert the user before & after cleaning process for every bottle. The machine should not squeeze the bottle during the cleaning process. The machine should be able to detect the water level in bottle in case of water is there and alert the user.					
+					
+3				
