@@ -49,3 +49,4 @@ DESIGN 4
 
 
 5.5 INTERACTION BETWEEN SUBSYSTEMS
+<img width="1080" height="590" alt="image" src="https://github.com/user-attachments/assets/8274b088-9187-4226-8ee7-93b649583f7c" />
