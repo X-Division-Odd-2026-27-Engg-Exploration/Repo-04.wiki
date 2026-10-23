@@ -37,7 +37,7 @@ Score Allocated	Justification for the Score
 
 DESIGN 4
 
-5.3PRODUCT ARCHITECTURE
+5.3PRODUCT 
 
 
 <img width="1920" height="1280" alt="image" src="https://github.com/user-attachments/assets/757910ae-b7f4-417c-9275-e29045201a57" />
@@ -48,3 +48,29 @@ DESIGN 4
 
 
 5.5 INTERACTION BETWEEN SUBSYSTEMS
+
+## Activity 3: Interaction Details
+
+### Block 1: Subsystem 1 Focus — Bottle Holding Unit
+
+| Type | Subsystem 2: Cleaning Unit | Subsystem 3: Control and Drainage Unit | Interaction Details |
+|---|---|---|---|
+| Spatial | The bottle is placed near the cleaning brush and water nozzle. | The bottle holder is placed above the tray that collects dirty water. | The holder keeps the bottle in the right position for cleaning. |
+| Data | The bottle's position helps the user place it correctly. | The bottle's position and the water flow can be checked during cleaning. | The user starts the machine after placing the bottle properly. |
+| Material | The bottle is cleaned using the brush and water spray. | Dirty water flows from the bottle into the collection tray. | The brush and water clean the bottle, and the dirty water flows into the tray. |
+
+### Block 2: Subsystem 2 Focus — Cleaning Unit
+
+| Type | Subsystem 1: Bottle Holding Unit | Subsystem 3: Control and Drainage Unit | Interaction Details |
+|---|---|---|---|
+| Spatial | The brush and water nozzle are placed in line with the bottle. | Pipes connect the water tank to the cleaning unit. | The brush reaches inside the bottle, and the pipe brings water from the tank. |
+| Data | The bottle's position helps the user clean it properly. | The switch controls when the motor and water pump start and stop. | The cleaning unit runs when the user switches on the machine. |
+| Material | The rotating brush and water help remove dirt from the bottle. | Clean water enters the bottle, and dirty water flows out through the drain. | Clean water goes in, and dirty water comes out. |
+
+### Block 3: Subsystem 3 Focus — Control and Drainage Unit
+
+| Type | Subsystem 1: Bottle Holding Unit | Subsystem 2: Cleaning Unit | Interaction Details |
+|---|---|---|---|
+| Spatial | The dirty-water tray is placed below the bottle holder. | The water tank and pipes are connected to the cleaning unit. | The tray is kept below the bottle so that it can collect dirty water. |
+| Data | The bottle's position helps the user place the collection tray correctly. | The water pump and cleaning process are controlled by the switch. | The user controls the cleaning process using the ON/OFF switch. |
+| Material | Dirty water flows from the bottle into the collection tray. | Clean water reaches the bottle through the pipe, and used water flows out. | The tray collects the dirty water after cleaning. |
