@@ -45,6 +45,9 @@ DESIGN 4
  
 5.4FUNCTION CLUSTERING
 
+<img width="1920" height="1280" alt="image" src="https://github.com/user-attachments/assets/29888726-c058-46a7-b688-f98e4b5f4b36" />
+
+
 
 5.5 INTERACTION BETWEEN SUBSYSTEMS
 
