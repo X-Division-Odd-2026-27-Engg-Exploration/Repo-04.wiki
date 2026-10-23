@@ -25,7 +25,7 @@ How much should the machine cost?
 how should the machine be powered?
 Why do you need a bottle cleaning machine?
 
-
+3.2 Survey & Requirements:Must clean inside of bottle properlyLow cost < Rs. 5000Automatic operationPortableLess water consumption
 
 
 3.3CLIENT'S OBJECTIVES
