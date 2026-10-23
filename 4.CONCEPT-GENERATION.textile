@@ -28,15 +28,11 @@ Signal the end of the cleaning cycle.
 
 4.3MORPHOLOGICAL CHART
 
- Morphological Chart				Means 1	Means 2	Means 3	Means 4	
-						
-No.	Subfunctions                   	
-1	Remove dirt from bottles					
-2	Supply cleaning liquid					
-3	Hold the bottle in position					
-4	Provide cleaning motion					
-5	Remove dirty water					
-6	Control machine operation	
+ Morphological Chart				
+<img width="1536" height="1024" alt="WhatsApp Image 2026-10-23 at 8 52 29 AM" src="https://github.com/user-attachments/assets/e28df238-0457-4f8e-9802-a12722b50f9d" />
+
+
+							
 
 
 4.4 GENERATED CONCEPTS
@@ -47,11 +43,11 @@ Serial
         bottle           	Rotating cylindrical brush	Fixed cleaning brush	High-pressure water  jet	Ultrasonic cleaning
 
 
-2	Supply cleaning water	         DC water pump	       Gravity-fed water tanK      Manual water supply  	Solenoid valve-controlled supply
-3	Hold the bottle	Screw clamp	Spring-loaded holder	  Rubber-grip holder	Adjustable bottle holder
-4	Generate cleaning motion	DC motor-driven rotation	Stepper motor-driven rotation	Crank-slider reciprocating mechanism	Manual hand-crank mechanism
-5	Apply cleaning solution	Separate solution tank	Soap dispenser pump	Venturi-based mixing system	Manual detergent addition
-6	Remove dirty water	Flexible drainage pipe	Drainage outlet	Collection tray	Suction pump
+2	Supply cleaning water	         DC water pump	         Gravity-fed water tanK      Manual water supply  	Solenoid valve-controlled supply
+3	Hold the bottle	Screw clamp	Spring-loaded holder	  Rubber-grip holder	   Adjustable bottle holder    Manual hand-crank mechanism
+4	Generate cleaning motion	DC motor-driven rotation    Stepper motor-driven rotation	Crank-slider reciprocating mechanism	
+5	Apply cleaning solution	  Separate solution tank	Soap dispenser pump	Venturi-based mixing system	Manual detergent addition
+6	Remove dirty water	Flexible drainage pipe      	Drainage outlet      	Collection tray	Suction pump
 7	Control the machine	Manual switches	Timer-based control	Arduino-based control	Sensor-based automatic control
 
 				
