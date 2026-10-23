@@ -30,6 +30,7 @@ DESIGN 4
 5.3PRODUCT ARCHITECTURE
 
 
+<img width="1920" height="1280" alt="image" src="https://github.com/user-attachments/assets/757910ae-b7f4-417c-9275-e29045201a57" />
 
 
  
