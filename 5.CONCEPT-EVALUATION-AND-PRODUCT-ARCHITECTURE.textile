@@ -25,6 +25,11 @@ Score Allocated	Justification for the Score
 
 5.2 SELECTED DESIGN
 
+DESIGN 4
+
+5.3PRODUCT ARCHITECTURE
+
+
 
 
  
