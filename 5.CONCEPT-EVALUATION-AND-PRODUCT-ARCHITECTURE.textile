@@ -14,28 +14,10 @@ pugh chart
 
 5.1 JUSTIFICATION FOR SCORE GIVEN
 
-Score Allocated	Justification for the Score
--9	spring can slip,unsafe
--14	foot trigger and spring is hard
-0	medium size
--6	custom spring needed
-0	spring and 2 tracks cost
-0	
-0	
-0	
-0	
-0	
--9	heavy weight can fall
--7	must relode with cord
--5	heavy weight not portable
--6	custom weight and cord
--6	weight and bars cost high
-9	lever gives full control
-7	simple lever arm action
-10	single track,light,compact
-6	standard lever and hinges
-12	1 track, lever which costs low
+
 	
+<img width="1920" height="1280" alt="image" src="https://github.com/user-attachments/assets/286c9d6e-5098-4f6a-b504-8e9b2415edf3" />
+
 
 5.2 SELECTED DESIGN
 
