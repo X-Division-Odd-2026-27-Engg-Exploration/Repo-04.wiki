@@ -25,9 +25,9 @@ DESIGN 3
 
 5.3PRODUCT ARCHITECTURE
 
-<img width="1136" height="1600" alt="image" src="https://github.com/user-attachments/assets/19209e0d-0cc7-4d6c-9588-f7aa43bcff67" />
+<img width="733" height="1073" alt="image" src="https://github.com/user-attachments/assets/c6c8e8ac-e561-46d2-b84b-5b99f0b48d6f" />
+<img width="1400" height="1380" alt="image" src="https://github.com/user-attachments/assets/69ee2647-55d2-4ed0-a749-918b707d84f1" />
 
-<img width="1233" height="1600" alt="image" src="https://github.com/user-attachments/assets/5e8aca17-e59b-487d-a91c-7a2dbcce0d15" />
 
  
 5.4FUNCTION CLUSTERING
