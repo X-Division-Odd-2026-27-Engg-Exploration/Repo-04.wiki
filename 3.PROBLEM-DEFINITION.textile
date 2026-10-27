@@ -28,3 +28,24 @@ PROBLEM DEFINATION :create a bottle cleaning machine
 | 7 | How much time should one cleaning cycle take? | 4 minutes |
 | 9 | How much water should it use? | 1/2 litre for a cycle |
 
+              PROBLEM   DEFINITION VERSION 1.1   :	machine is taking 4 minutes which saves the time and it takes 0.5 litre of water per cycle which saves water	
+
+3.4 IDENTIFY CONSTRAINTS
+| Constraint |
+| :--- |
+| plastic bottels |
+| 1 liter bottels |
+| dc motor |
+| 0.192 meter cube |
+| up to 2000 |
+
+
+
+3.5ESTABLISHING FUNCTIONS
+| Functions |
+| :--- |
+| Clean the entire internal surface. |
+| Clean external surfaces. |
+| directly from tap |
+| from brush |
+| through corner clamps
