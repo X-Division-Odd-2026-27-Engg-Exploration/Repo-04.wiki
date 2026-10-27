@@ -50,3 +50,5 @@ PROBLEM DEFINATION :create a bottle cleaning machine
 | directly from tap |
 | from brush |
 | through corner clamps
+
+PROBLEM DEFINATION VERSION 1.3:	Design a bottle cleaning machine that is constrained to plastic bottles of 1 liter size, DC motor power, maximum space of 0.192 cubic meter, maximum water of 0.5 litre per cycle, maximum time of 4 minutes per cycle, and maximum cost of Rs.2000.			
