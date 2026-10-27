@@ -1,1 +1,28 @@
-.
+ 4.1 ESTABLISHING FUNCTIONS
+
+
+| No. | What User Wants | What Designer Will Do |
+| :--- | :--- | :--- |
+| 1 | Clean dirty bottles | Use brush to remove dirt |
+| 2 | Remove dirt and stains | Add good brushes for scrubbing |
+| 3 | Need water supply | Make a tap design |
+| 4 | Clean inside of bottle | Put brush inside |
+| 5 | Clean outside of bottle | Make outside cleaning part |
+| 6 | Dry the bottles | Dry by air / wind |
+| 7 | Control water flow | Add a valve |
+| 8 | Machine should not rust | Use stainless steel |
+| 9 | Should be portable | Make light weight body |
+| 10 | Easy to repair | Use local parts - brush etc |
+| 11 | Bottle should hold tight | Use corner clamps to hold |
+| 12 | Should not damage bottle | Use soft brush |
+
+4.2 FUNCTION TREE
+
+<img width="1103" height="716" alt="image" src="https://github.com/user-attachments/assets/b152eda6-e0b8-42d3-afdd-1840e59079b8" />
+
+4.3 MORPHOLOGICAL CHART
+<img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/d1117c6f-434f-4e95-85bc-1363f49f5f2c" />
+
+4.4GENERATED CONCEPTS
+
+
