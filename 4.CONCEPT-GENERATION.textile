@@ -24,4 +24,14 @@
 <img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/d1117c6f-434f-4e95-85bc-1363f49f5f2c" />
 
 4.4GENERATED CONCEPTS
+
+| Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| INTAKE OF BOTTEL | rancking with four corners | conveyor belt | robotic arm | rotary feeder | manual loading tray with screw |
+| CLAMPING HOLDING METHOD | screw clamp | pneumatic gripper | vaccum suction holder | spring clamp | magnetic clamp |
+| CLEANING METHOD | rotating brush | high pressure water jet | ultersonic | steam cleaning | needle jet |
+| WATER SUPPLY METHOD | tap | pump and tank with recycling | recycled water | gravity tank | pressurized air water mix |
+| DISPLAYING SIGNAL FOR PROCESS | led | buzzer sound | lcd display | moving components indicator | mobile app notification |
+| DRYING OUTFEED | naturally | hot air blower | spin drying drum | tilt mechanism | IR heater dry |
+
 		
