@@ -39,6 +39,7 @@ PROBLEM DEFINATION :create a bottle cleaning machine
 | 0.192 meter cube |
 | up to 2000 |
 
+              PROBLEM   DEFINITION VERSION 1.2   :	 the botel which is hold through clamps is cleaned entire internal and external surface using brush tap water .	
 
 
 3.5ESTABLISHING FUNCTIONS
