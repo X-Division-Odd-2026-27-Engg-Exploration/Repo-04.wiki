@@ -21,3 +21,10 @@ PROBLEM DEFINATION :create a bottle cleaning machine
 3.2 basic survey and requirements
 
 3.3 IDENTIFY CLINTES OBJECTIVES
+
+
+| No | Question | Answer = Objective |
+| :--- | :--- | :--- |
+| 7 | How much time should one cleaning cycle take? | 4 minutes |
+| 9 | How much water should it use? | 1/2 litre for a cycle |
+
