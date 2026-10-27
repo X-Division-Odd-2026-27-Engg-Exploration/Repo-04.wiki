@@ -27,6 +27,7 @@ DESIGN 3
 
 <img width="733" height="1073" alt="image" src="https://github.com/user-attachments/assets/c6c8e8ac-e561-46d2-b84b-5b99f0b48d6f" />
 <img width="1405" height="1600" alt="image" src="https://github.com/user-attachments/assets/ec388630-c0b2-4c51-88e2-f1cd64161053" />
+<img width="764" height="1052" alt="image" src="https://github.com/user-attachments/assets/2e8f9ade-ba42-4979-ac1c-b8148baa6631" />
 
  
 5.4FUNCTION CLUSTERING
