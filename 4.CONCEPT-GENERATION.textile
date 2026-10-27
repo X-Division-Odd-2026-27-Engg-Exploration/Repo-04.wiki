@@ -29,7 +29,7 @@ Signal the end of the cleaning cycle.
 4.3MORPHOLOGICAL CHART
 
  Morphological Chart				
-<img width="2352" height="1040" alt="image" src="https://github.com/user-attachments/assets/280934f9-6d62-46eb-a7a2-6ca2b5826458" />
+<img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/7f75ab09-f4ca-4bb9-9fd2-73ecf480a2c1" />
 
 
 
