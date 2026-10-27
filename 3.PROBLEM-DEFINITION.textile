@@ -1,1 +1,17 @@
+PROBLEM DEFINATION :create a bottle cleaning machine 
 
+3.1QUESTION AND ANSWER
+| No | Questions | Answers |
+| :--- | :--- | :--- |
+| 1 | What types of bottles should it clean? | plastic bottles |
+| 2 | What bottle sizes should it support? | 1 liter bottles |
+| 3 | Should it clean the inside of bottles? | Clean the entire internal surface. |
+| 4 | Should it clean the outside of bottles? | Clean external surfaces. |
+| 5 | How should the machine supply water? | directly from tap |
+| 6 | How should dirt be removed? | from brush |
+| 7 | How much time should one cleaning cycle take? | 4 minutes |
+| 8 | How should the bottle be held? | through corner clamps |
+| 9 | How much water should it use? | 1/2 litre for a cycle |
+| 10 | How should the machine be powered? | dc motor |
+| 11 | How much space should it occupy? | 0.192 meter cube |
+| 12 | How much should the machine cost? | up to 2000 |
